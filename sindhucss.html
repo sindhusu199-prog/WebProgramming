@@ -1,0 +1,101 @@
+<!-- <style>
+    h1 {
+    color: blue;
+    font-size: 100px;
+}
+
+p {
+    color: green;
+}
+</style>
+
+<h1>Hello World</h1>
+<p>Welcome to my website.</p> -->
+
+<!-- element selector
+<style>
+    h1{
+        color:red;
+    }
+</style>
+
+<h1>My name is sindhu</h1> -->
+
+<!-- id selector -->
+
+<!-- <style>
+    #heading{
+        color:rgb(255, 0, 255);
+}
+</style>
+<h1 id = "heading">Welcome All of You</h1> -->
+
+<!-- class demo -->
+<!--  
+ <style>
+    .demo {
+    color: green;
+    font-size: 100px;
+}
+ </style>
+ p class="demo">Hello my love Raja</p> -->
+ <!-- <style>
+    h1, h2, p {
+    color: purple;
+    font-size: 50px}
+ </style>
+
+ <h1>Hello</h1>
+ <p>This is my first html program</p>
+ <h2>Hello everone</h2>
+
+  -->
+
+
+
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Box Model Example</title>
+  <style>
+    /* Outer container just to make the transparent margin visible */
+    .wall {
+      background-color: #f0f0f0;
+      display: inline-block;
+      border: 1px dashed #999;
+    }
+
+    .box {
+      /* 1. CONTENT: The core text and its background */
+      width: 200px;
+      background-color: #3498db; /* Blue */
+      color: white;
+      text-align: center;
+      font-family: sans-serif;
+
+      /* 2. PADDING: Space inside the border (shows the blue background) */
+      padding: 25px;
+
+      /* 3. BORDER: Solid line wrapping the padding and content */
+      border: 8px solid #2c3e50; /* Dark Navy */
+
+      /* 4. MARGIN: Empty space outside the border (shows the gray .wall behind it) */
+      margin: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wall">
+    <div class="box">
+      <strong>1. Content</strong><br>
+      (Blue area + padding)<br>
+      (Dark line = Border)<br>
+      (Gray outside = Margin)
+    </div>
+  </div>
+
+</body>
+</html>
